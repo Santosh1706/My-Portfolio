@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Santosh Pathak Portfolio</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 50px 20px;
+    background: black;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ⭐ STAR BACKGROUND */
+.stars {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle 2s infinite ease-in-out;
+}
+
+@keyframes twinkle {
+    0%, 100% { opacity: 0.2; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.5); }
+}
+
+/* COLORS */
+.blue { color: #00aaff; }
+.green { color: #28a745; }
+.orange { color: #ff9800; }
+
+/* CURSOR */
+.typing::after {
+    content: "|";
+    animation: blink 1s infinite;
+}
+
+.done::after {
+    content: "";
+}
+
+@keyframes blink {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0; }
+}
+
+/* ⭐ PROFILE IMAGE */
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 2px solid #00aaff;
+    box-shadow: 0 0 20px rgba(0,170,255,0.6);
+    background: white;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.github-btn { background: #24292e; }
+.linkedin-btn { background: #0A66C2; }
+.resume-btn { background: #ff9800; }
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px rgba(0,170,255,0.6);
+}
+
+/* EMAIL */
+.email span {
+    color: #00aaff;
+    font-weight: bold;
+}
+
+/* ABOUT */
+.about {
+    margin: 40px auto;
+    width: 70%;
+    padding: 20px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(0,170,255,0.4);
+    border-radius: 15px;
+    transition: 0.4s;
+}
+.about:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 30px rgba(0,170,255,0.8);
+}
+
+/* SECTION */
+section {
+    margin-top: 50px;
+}
+
+/* CARD */
+.card {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 18px;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid #00aaff;
+    border-radius: 12px;
+    transition: 0.3s;
+    color: white;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: rgba(0,170,255,0.2);
+    box-shadow: 0 8px 20px rgba(0,170,255,0.4);
+}
+
+/* PROJECT LINK */
+.card a {
+    color: #00aaff;
+    text-decoration: none;
+}
+.card a:hover {
+    text-decoration: underline;
+}
+
+/* INFO BOX */
+.info-box {
+    width: 70%;
+    margin: 40px auto;
+    padding: 25px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid #00aaff;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.info-box:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 25px rgba(0,170,255,0.7);
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+
+<header>
+
+   <img src="WhatsApp Image 2026-04-22 at 3.49.10 PM.jpeg" class="profile-img">
+
+    <h1><span id="typing-name" class="typing"></span></h1>
+    <h2><span id="typing-role" class="typing"></span></h2>
+
+   
+
+    <a href="https://github.com/Santosh1706?tab=repositories" class="btn github-btn" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/santosh017" class="btn linkedin-btn" target="_blank">LinkedIn</a>
+    <a href="https://drive.google.com/file/d/1w4y2DWILokUlq0sVggIuaf0IKo_MLQVo/view?usp=drivesdk" download class="btn resume-btn">Download Resume</a>
+</header>
+
+<div class="about">
+    <h2>About Me</h2>
+    <p>
+        I am <b>Santosh Pathak</b>, an aspiring Azure Data Engineer, I specialize in transforming
+        raw data into actionable insights through expertise in data integration, ETL processes, 
+        and data warehousing.I leverage Azure Synapse, Azure Data Factory, and Azure Databricks
+        to design and implement scalable, efficient data pipelines that enable data-driven 
+        decision-making and optimize business performance.
+    </p>
+</div>
+
+<section>
+<h2>Skills</h2>
+
+<div class="card">Azure Data Factory | Databricks | Synapse</div>
+<div class="card">SQL | Python | PySpark</div>
+<div class="card">ADLS | Blob Storage | Data Warehouse</div>
+<div class="card">Azure DevOps | VS Code</div>
+</section>
+
+<section>
+<h2>Education & Experience</h2>
+
+<div class="info-box">
+    <h3>Education</h3>
+    <p>GL Bajaj Group of Institution, Mathura</p>
+    <p>B.Tech - Computer Science and Engineering</p>
+    <p>CGPA - 8.0</p>
+
+    <br>
+
+    <h3>Experience</h3>
+    <p>Data Engineer Intern</p>
+    <p>RapidCode | Remote | Jan 2026 - Present</p>
+</div>
+</section>
+
+<section>
+<h2>Certifications</h2>
+
+<a class="cert-link" href="https://learn.microsoft.com/en-us/users/santoshpathak-8179/credentials/af6aabb00872ab1a" target="_blank">
+    <div class="card">Microsoft Azure Fundamentals</div>
+</a>
+
+<a class="cert-link" href="https://learn.microsoft.com/en-us/users/santoshpathak-8179/credentials/a3dca75676b45820" target="_blank">
+    <div class="card">Azure Data Fundamentals</div>
+</a>
+
+<a class="cert-link" href="https://learn.microsoft.com/en-us/users/santoshpathak-8179/credentials/8951d2235485c00" target="_blank">
+    <div class="card">Azure AI Fundamentals</div>
+</a>
+
+</section>
+
+<section>
+<h2>Projects</h2>
+
+<div class="card">
+<h3>Credit Card Intelligence</h3>
+<a href="https://github.com/Santosh1706/Real-Time-Explainable-Credit-Intelligence-System" target="_blank">View Project</a>
+</div>
+
+<div class="card">
+<h3>Food Delivery Dashboard</h3>
+<a href="https://github.com/Santosh1706/Food-Delivery-Dashboard" target="_blank">View Project</a>
+</div>
+
+
+</section>
+
+<!-- ✅ CONTACT SECTION ADDED -->
+<section>
+<h2>Contact</h2>
+
+<div class="info-box">
+    <p>📞 Phone: <span>+91 8192087124</span></p>
+    <p>📧 Email: <span>Okaysantoshpathak@gmail.com</span></p>
+    <p class="email">
+      
+    </p>
+    <p>🔗 LinkedIn: 
+        <a href="https://www.linkedin.com/in/santosh017" target="_blank" style="color:#00aaff;">
+            View Profile
+        </a>
+    </p>
+</div>
+
+</section>
+
+<script>
+
+const starContainer = document.getElementById("stars");
+
+for (let i = 0; i < 80; i++) {
+    let star = document.createElement("div");
+    star.className = "star";
+    star.style.top = Math.random() * 100 + "%";
+    star.style.left = Math.random() * 100 + "%";
+    starContainer.appendChild(star);
+}
+
+function typeName(el, text, speed) {
+    let i = 0;
+    function typing() {
+        if (i < text.length) {
+            el.innerHTML += text.charAt(i);
+            i++;
+            setTimeout(typing, speed);
+        } else {
+            el.classList.remove("typing");
+            el.classList.add("done");
+        }
+    }
+    typing();
+}
+
+const text = [
+    { text: "Aspiring Data Engineer", class: "blue" },
+    { text: "Azure & Python Developer", class: "green" },
+];
+
+let i = 0, j = 0, isDeleting = false;
+
+function type() {
+    let current = text[i];
+    let el = document.getElementById("typing-role");
+
+    if (!isDeleting) {
+        el.innerHTML = `<span class="${current.class}">` +
+            current.text.substring(0, j + 1) + `</span>`;
+        j++;
+        if (j === current.text.length) {
+            isDeleting = true;
+            setTimeout(type, 1200);
+            return;
+        }
+    } else {
+        el.innerHTML = `<span class="${current.class}">` +
+            current.text.substring(0, j - 1) + `</span>`;
+        j--;
+        if (j === 0) {
+            isDeleting = false;
+            i = (i + 1) % text.length;
+        }
+    }
+
+    setTimeout(type, 80);
+}
+
+typeName(document.getElementById("typing-name"), "Santosh Pathak", 100);
+type();
+
+</script>
+
+</body>
+</html>
